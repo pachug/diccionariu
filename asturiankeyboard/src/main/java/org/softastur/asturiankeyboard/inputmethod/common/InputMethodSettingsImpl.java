@@ -14,13 +14,7 @@
  * limitations under the License.
  */
 
-/**
- * This is a part of the inputmethod-common static Java library.
- * The original source code can be found at frameworks/opt/inputmethodcommon of Android Open Source
- * Project.
- */
-
-package com.android.inputmethodcommon;
+package org.softastur.asturiankeyboard.inputmethod.common;
 
 import android.content.Context;
 import android.content.Intent;
@@ -36,7 +30,10 @@ import android.view.inputmethod.InputMethodSubtype;
 
 import java.util.List;
 
-/* package private */ class InputMethodSettingsImpl implements InputMethodSettingsInterface {
+/**
+ * Implementation of InputMethodSettingsInterface.
+ */
+class InputMethodSettingsImpl implements InputMethodSettingsInterface {
     private Preference mSubtypeEnablerPreference;
     private int mInputMethodSettingsCategoryTitleRes;
     private CharSequence mInputMethodSettingsCategoryTitle;
@@ -112,18 +109,13 @@ import java.util.List;
         }
         return sb.toString();
     }
-    /**
-     * {@inheritDoc}
-     */
+
     @Override
     public void setInputMethodSettingsCategoryTitle(int resId) {
         mInputMethodSettingsCategoryTitleRes = resId;
         updateSubtypeEnabler();
     }
 
-    /**
-     * {@inheritDoc}
-     */
     @Override
     public void setInputMethodSettingsCategoryTitle(CharSequence title) {
         mInputMethodSettingsCategoryTitleRes = 0;
@@ -131,18 +123,12 @@ import java.util.List;
         updateSubtypeEnabler();
     }
 
-    /**
-     * {@inheritDoc}
-     */
     @Override
     public void setSubtypeEnablerTitle(int resId) {
         mSubtypeEnablerTitleRes = resId;
         updateSubtypeEnabler();
     }
 
-    /**
-     * {@inheritDoc}
-     */
     @Override
     public void setSubtypeEnablerTitle(CharSequence title) {
         mSubtypeEnablerTitleRes = 0;
@@ -150,18 +136,12 @@ import java.util.List;
         updateSubtypeEnabler();
     }
 
-    /**
-     * {@inheritDoc}
-     */
     @Override
     public void setSubtypeEnablerIcon(int resId) {
         mSubtypeEnablerIconRes = resId;
         updateSubtypeEnabler();
     }
 
-    /**
-     * {@inheritDoc}
-     */
     @Override
     public void setSubtypeEnablerIcon(Drawable drawable) {
         mSubtypeEnablerIconRes = 0;

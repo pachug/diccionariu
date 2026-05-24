@@ -19,7 +19,7 @@ package org.softastur.asturiankeyboard;
 import android.content.Intent;
 import android.os.Bundle;
 import android.preference.PreferenceActivity;
-import com.android.inputmethodcommon.InputMethodSettingsFragment;
+import org.softastur.asturiankeyboard.inputmethod.common.InputMethodSettingsFragment;
 
 /**
  * Displays the IME preferences inside the input method setting.

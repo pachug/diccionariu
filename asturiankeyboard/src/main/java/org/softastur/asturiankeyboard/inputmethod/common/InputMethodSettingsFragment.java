@@ -14,13 +14,7 @@
  * limitations under the License.
  */
 
-/**
- * This is a part of the inputmethod-common static Java library.
- * The original source code can be found at frameworks/opt/inputmethodcommon of Android Open Source
- * Project.
- */
-
-package com.android.inputmethodcommon;
+package org.softastur.asturiankeyboard.inputmethod.common;
 
 import android.content.Context;
 import android.graphics.drawable.Drawable;
@@ -34,6 +28,7 @@ import android.preference.PreferenceFragment;
 public abstract class InputMethodSettingsFragment extends PreferenceFragment
         implements InputMethodSettingsInterface {
     private final InputMethodSettingsImpl mSettings = new InputMethodSettingsImpl();
+
     @Override
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -42,57 +37,36 @@ public abstract class InputMethodSettingsFragment extends PreferenceFragment
         mSettings.init(context, getPreferenceScreen());
     }
 
-    /**
-     * {@inheritDoc}
-     */
     @Override
     public void setInputMethodSettingsCategoryTitle(int resId) {
         mSettings.setInputMethodSettingsCategoryTitle(resId);
     }
 
-    /**
-     * {@inheritDoc}
-     */
     @Override
     public void setInputMethodSettingsCategoryTitle(CharSequence title) {
         mSettings.setInputMethodSettingsCategoryTitle(title);
     }
 
-    /**
-     * {@inheritDoc}
-     */
     @Override
     public void setSubtypeEnablerTitle(int resId) {
         mSettings.setSubtypeEnablerTitle(resId);
     }
 
-    /**
-     * {@inheritDoc}
-     */
     @Override
     public void setSubtypeEnablerTitle(CharSequence title) {
         mSettings.setSubtypeEnablerTitle(title);
     }
 
-    /**
-     * {@inheritDoc}
-     */
     @Override
     public void setSubtypeEnablerIcon(int resId) {
         mSettings.setSubtypeEnablerIcon(resId);
     }
 
-    /**
-     * {@inheritDoc}
-     */
     @Override
     public void setSubtypeEnablerIcon(Drawable drawable) {
         mSettings.setSubtypeEnablerIcon(drawable);
     }
 
-    /**
-     * {@inheritDoc}
-     */
     @Override
     public void onResume() {
         super.onResume();
